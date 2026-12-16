@@ -1,206 +1,206 @@
 {
-  "generated_at": "2026-12-16T08:08:57+09:00",
-  "basis_date": "2026-12-16",
+  "generated_at": "2026-12-17T08:08:43+09:00",
+  "basis_date": "2026-12-17",
   "target_month": "2026-12",
   "queries": {
     "q1_official_monthly": {
       "rows": [
         {
           "year_month": "2025-04",
-          "lks": 299842115,
+          "lks": 299889469,
           "mny": 4924364,
           "pd": 7796413
         },
         {
           "year_month": "2025-05",
-          "lks": 319286631,
+          "lks": 319444808,
           "mny": 5302392,
           "pd": 7825644
         },
         {
           "year_month": "2025-06",
-          "lks": 324276024,
+          "lks": 324090511,
           "mny": 4843494,
           "pd": 7375303
         },
         {
           "year_month": "2025-07",
-          "lks": 352065532,
+          "lks": 352317920,
           "mny": 4707957,
           "pd": 7176355
         },
         {
           "year_month": "2025-08",
-          "lks": 365787590,
+          "lks": 365658341,
           "mny": 4258938,
           "pd": 6889460
         },
         {
           "year_month": "2025-09",
-          "lks": 362000651,
+          "lks": 362138357,
           "mny": 4380271,
           "pd": 7576915
         },
         {
           "year_month": "2025-10",
-          "lks": 375738002,
+          "lks": 375837230,
           "mny": 4447538,
           "pd": 8558880
         },
         {
           "year_month": "2025-11",
-          "lks": 364011541,
+          "lks": 363860012,
           "mny": 4666338,
           "pd": 9545748
         },
         {
           "year_month": "2025-12",
-          "lks": 375873341,
+          "lks": 375578880,
           "mny": 4709470,
           "pd": 10165103
         },
         {
           "year_month": "2026-01",
-          "lks": 371661724,
+          "lks": 371950034,
           "mny": 4548392,
           "pd": 9723534
         },
         {
           "year_month": "2026-02",
-          "lks": 331765169,
+          "lks": 331566490,
           "mny": 4245214,
           "pd": 9045613
         },
         {
           "year_month": "2026-03",
-          "lks": 356542648,
+          "lks": 356432376,
           "mny": 4420541,
           "pd": 8654908
         },
         {
           "year_month": "2026-04",
-          "lks": 335218031,
+          "lks": 335439825,
           "mny": 4164079,
           "pd": 7739234
         },
         {
           "year_month": "2026-05",
-          "lks": 345220991,
+          "lks": 345443516,
           "mny": 4470075,
           "pd": 8875475
         },
         {
           "year_month": "2026-06",
-          "lks": 341245378,
+          "lks": 341229126,
           "mny": 4370647,
           "pd": 8670759
         },
         {
           "year_month": "2026-07",
-          "lks": 356605026,
+          "lks": 356688401,
           "mny": 4660785,
           "pd": 9080741
         },
         {
           "year_month": "2026-08",
-          "lks": 361420084,
+          "lks": 361391536,
           "mny": 4646291,
           "pd": 10501785
         },
         {
           "year_month": "2026-09",
-          "lks": 356886380,
+          "lks": 357161250,
           "mny": 4378640,
           "pd": 9853964
         },
         {
           "year_month": "2026-10",
-          "lks": 370361026,
+          "lks": 370351364,
           "mny": 4704595,
           "pd": 10423369
         },
         {
           "year_month": "2026-11",
-          "lks": 355411125,
+          "lks": 355636762,
           "mny": 4184806,
           "pd": 11670195
         },
         {
           "year_month": "2026-12",
-          "lks": 335906251,
-          "mny": 3457789,
-          "pd": 12882352
+          "lks": 337726283,
+          "mny": 3500572,
+          "pd": 13023407
         },
         {
           "year_month": "2027-01",
-          "lks": 245766091,
-          "mny": 957741,
-          "pd": 11932812
+          "lks": 247383139,
+          "mny": 981114,
+          "pd": 11944937
         },
         {
           "year_month": "2027-02",
-          "lks": 193845420,
-          "mny": 440447,
+          "lks": 194129318,
+          "mny": 450588,
           "pd": 10247530
         },
         {
           "year_month": "2027-03",
-          "lks": 196469403,
-          "mny": 286937,
+          "lks": 196647883,
+          "mny": 298164,
           "pd": 8309425
         },
         {
           "year_month": "2027-04",
-          "lks": 172630099,
-          "mny": -158615,
-          "pd": 4783680
+          "lks": 172803978,
+          "mny": -147749,
+          "pd": 4867280
         },
         {
           "year_month": "2027-05",
-          "lks": 158104053,
-          "mny": -480917,
-          "pd": 2557019
+          "lks": 158304768,
+          "mny": -469689,
+          "pd": 2665002
         },
         {
           "year_month": "2027-06",
-          "lks": 131286421,
-          "mny": -637524,
-          "pd": 303589
+          "lks": 131494759,
+          "mny": -626659,
+          "pd": 321006
         },
         {
           "year_month": "2027-07",
-          "lks": 111075579,
-          "mny": -895270,
+          "lks": 111292625,
+          "mny": -903441,
           "pd": 0
         },
         {
           "year_month": "2027-08",
-          "lks": 84595977,
-          "mny": -905897,
+          "lks": 84812100,
+          "mny": -916941,
           "pd": 0
         },
         {
           "year_month": "2027-09",
-          "lks": 57623393,
-          "mny": -893240,
+          "lks": 57841997,
+          "mny": -903929,
           "pd": 0
         },
         {
           "year_month": "2027-10",
-          "lks": 36740651,
-          "mny": -762267,
+          "lks": 36994938,
+          "mny": -773311,
           "pd": 0
         },
         {
           "year_month": "2027-11",
-          "lks": 17640657,
-          "mny": -540778,
+          "lks": 17887854,
+          "mny": -551466,
           "pd": 0
         },
         {
           "year_month": "2027-12",
-          "lks": 3159111,
-          "mny": -450548,
+          "lks": 3350952,
+          "mny": -461593,
           "pd": 0
         }
       ]
@@ -210,52 +210,52 @@
         {
           "plan_name": "スタンダードプラン",
           "payment_type": "一括",
-          "fa_per_day_cur": 453.093875459127,
+          "fa_per_day_cur": 454.8349052701249,
           "fa_per_day_prev": 488.50715761113605,
-          "n_window": 1167,
-          "window_days": 10092,
+          "n_window": 1067,
+          "window_days": 8655,
           "n_lag": 105,
-          "lag_days": 2490
+          "lag_days": 2467
         },
         {
           "plan_name": "ライトプラン",
           "payment_type": "一括",
-          "fa_per_day_cur": 312.10371521745753,
+          "fa_per_day_cur": 311.97692650334074,
           "fa_per_day_prev": 334.3498962083191,
-          "n_window": 656,
-          "window_days": 5416,
-          "n_lag": 25,
-          "lag_days": 573
+          "n_window": 605,
+          "window_days": 4629,
+          "n_lag": 29,
+          "lag_days": 632
         },
         {
           "plan_name": "レギュラープラン",
           "payment_type": "一括",
-          "fa_per_day_cur": 970.1718495663371,
+          "fa_per_day_cur": 986.8852274591604,
           "fa_per_day_prev": 1394.2403876241883,
-          "n_window": 55,
-          "window_days": 518,
-          "n_lag": 47,
-          "lag_days": 1208
+          "n_window": 50,
+          "window_days": 439,
+          "n_lag": 51,
+          "lag_days": 1272
         },
         {
           "plan_name": "レギュラープラン",
           "payment_type": "分割",
-          "fa_per_day_cur": 678.5979918797323,
+          "fa_per_day_cur": 687.6849090524535,
           "fa_per_day_prev": 1318.4717606485422,
-          "n_window": 242,
-          "window_days": 2183,
-          "n_lag": 195,
-          "lag_days": 4698
+          "n_window": 222,
+          "window_days": 1865,
+          "n_lag": 211,
+          "lag_days": 4928
         },
         {
           "plan_name": "卒業生プラン",
           "payment_type": "一括",
-          "fa_per_day_cur": 159.8293590394047,
+          "fa_per_day_cur": 159.4207912597252,
           "fa_per_day_prev": 165.30750893921336,
-          "n_window": 136,
-          "window_days": 1171,
-          "n_lag": 1,
-          "lag_days": 30
+          "n_window": 124,
+          "window_days": 1003,
+          "n_lag": 2,
+          "lag_days": 46
         }
       ]
     },
@@ -263,12 +263,12 @@
       "rows": [
         {
           "service_key": "money",
-          "fa_per_day_cur": 597.8791856925419,
+          "fa_per_day_cur": 596.8789120715351,
           "fa_per_day_prev": 741.4890915593705,
-          "n_window": 37,
-          "window_days": 298,
-          "n_lag": 8,
-          "lag_days": 187,
+          "n_window": 35,
+          "window_days": 267,
+          "n_lag": 7,
+          "lag_days": 168,
           "n_active_cur": 257,
           "n_active_prev": 256
         },
@@ -289,18 +289,18 @@
       "rows": [
         {
           "channel": "オンライン",
-          "n_users": 35109,
-          "booked_fa": 300417533
+          "n_users": 35129,
+          "booked_fa": 301849581
         },
         {
           "channel": "拠点",
-          "n_users": 4042,
-          "booked_fa": 29818442
+          "n_users": 4044,
+          "booked_fa": 29933054
         },
         {
           "channel": "分類不能",
-          "n_users": 11309,
-          "booked_fa": 6426864
+          "n_users": 11308,
+          "booked_fa": 6633192
         },
         {
           "channel": "成約記録なし",
@@ -507,7 +507,7 @@
           "channel": "分類不能",
           "dom": 17,
           "n_conv": 1,
-          "fa_per_conv": 0.0
+          "fa_per_conv": 148000.0
         },
         {
           "channel": "分類不能",
@@ -701,7 +701,7 @@
           "dom": 4,
           "n_all": 16,
           "n_valid": 12,
-          "booked_fa_valid": 179577
+          "booked_fa_valid": 192810
         },
         {
           "channel": "オンライン",
@@ -728,8 +728,8 @@
           "channel": "オンライン",
           "dom": 8,
           "n_all": 24,
-          "n_valid": 20,
-          "booked_fa_valid": 364572
+          "n_valid": 17,
+          "booked_fa_valid": 335772
         },
         {
           "channel": "オンライン",
@@ -756,15 +756,15 @@
           "channel": "オンライン",
           "dom": 12,
           "n_all": 30,
-          "n_valid": 23,
-          "booked_fa_valid": 304675
+          "n_valid": 22,
+          "booked_fa_valid": 281875
         },
         {
           "channel": "オンライン",
           "dom": 13,
           "n_all": 19,
-          "n_valid": 19,
-          "booked_fa_valid": 246125
+          "n_valid": 18,
+          "booked_fa_valid": 225725
         },
         {
           "channel": "オンライン",
@@ -778,7 +778,14 @@
           "dom": 15,
           "n_all": 27,
           "n_valid": 27,
-          "booked_fa_valid": 373471
+          "booked_fa_valid": 397307
+        },
+        {
+          "channel": "オンライン",
+          "dom": 16,
+          "n_all": 26,
+          "n_valid": 25,
+          "booked_fa_valid": 166102
         },
         {
           "channel": "分類不能",
@@ -793,13 +800,6 @@
           "n_all": 1,
           "n_valid": 1,
           "booked_fa_valid": 4055
-        },
-        {
-          "channel": "分類不能",
-          "dom": 11,
-          "n_all": 1,
-          "n_valid": 1,
-          "booked_fa_valid": 22800
         },
         {
           "channel": "分類不能",
@@ -881,9 +881,9 @@
         {
           "channel": "拠点",
           "dom": 11,
-          "n_all": 3,
-          "n_valid": 3,
-          "booked_fa_valid": 55726
+          "n_all": 4,
+          "n_valid": 4,
+          "booked_fa_valid": 90444
         },
         {
           "channel": "拠点",
@@ -912,6 +912,13 @@
           "n_all": 3,
           "n_valid": 3,
           "booked_fa_valid": 8515
+        },
+        {
+          "channel": "拠点",
+          "dom": 16,
+          "n_all": 1,
+          "n_valid": 1,
+          "booked_fa_valid": 0
         }
       ]
     },
@@ -923,7 +930,7 @@
           "plan_sutara": 126.0,
           "src_regular": "実績",
           "src_sutara": "実績",
-          "as_of": "2026-12-16"
+          "as_of": "2026-12-17"
         },
         {
           "month": "2026-12",
@@ -931,7 +938,7 @@
           "plan_sutara": 121.0,
           "src_regular": "ヨミ",
           "src_sutara": "ヨミ",
-          "as_of": "2026-12-16"
+          "as_of": "2026-12-17"
         },
         {
           "month": "2027-01",
@@ -939,7 +946,7 @@
           "plan_sutara": 189.0,
           "src_regular": "ヨミ",
           "src_sutara": "ヨミ",
-          "as_of": "2026-12-16"
+          "as_of": "2026-12-17"
         }
       ]
     },
@@ -947,23 +954,23 @@
       "rows": [
         {
           "month": "2026-12",
-          "yomi_total": 333281615.48333776,
-          "as_of": "2026-12-16"
+          "yomi_total": 333286365.62270373,
+          "as_of": "2026-12-17"
         },
         {
           "month": "2027-01",
-          "yomi_total": 334100464.58281845,
-          "as_of": "2026-12-16"
+          "yomi_total": 334117410.7304362,
+          "as_of": "2026-12-17"
         },
         {
           "month": "2027-02",
-          "yomi_total": 310613778.7087029,
-          "as_of": "2026-12-16"
+          "yomi_total": 310632977.62226945,
+          "as_of": "2026-12-17"
         },
         {
           "month": "2027-03",
-          "yomi_total": 351822074.3531725,
-          "as_of": "2026-12-16"
+          "yomi_total": 351845968.3801545,
+          "as_of": "2026-12-17"
         }
       ]
     }
@@ -992,11 +999,11 @@
   "meta": {
     "bytes_processed": {
       "q1_official_monthly": 3366,
-      "q2_lks_pending": 1034280127,
-      "q3_mny_pd_pending": 1558716489,
-      "q4_lks_channel_booked": 952016962,
-      "q5_conv_profile": 952016962,
-      "q6_conv_actuals": 952016962,
+      "q2_lks_pending": 1034413928,
+      "q3_mny_pd_pending": 1558904475,
+      "q4_lks_channel_booked": 952112092,
+      "q5_conv_profile": 952112092,
+      "q6_conv_actuals": 952112092,
       "q7_conv_plan": 26168,
       "q8_yomi": 1568
     }
